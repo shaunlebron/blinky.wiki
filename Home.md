@@ -2,7 +2,7 @@
 Quake Lenses is a late successor to [Fisheye Quake](http://strlen.com/gfxengine/fisheyequake/).  It allows the user to experiment with several different views using fish-eye camera lenses, panoramic photography mappings, and cartographic map projections.
 
 ## Demonstration
-The Panini Projection is somewhat of a compromise between the fisheye and standard lenses.  It offers the range of the fisheye, but with a standard perspective that does not evoke motion sickness.  
+The [Panini Projection](http://vedutismo.net/Pannini/) is somewhat of a compromise between the fisheye and standard lenses.  Unlike the fisheye, it retains the shape of the objects in its margins while also keeping vertical lines straight.  And it offers twice the range of the standard projection.
 
 <table>
 
