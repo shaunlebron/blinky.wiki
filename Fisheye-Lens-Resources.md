@@ -9,3 +9,7 @@
 
 
 * How Matrox implemented wide FOVs using vertex shaders [[http://pdffinder.net/A-Conceptual-and-Practical-Look-into-Spherical-Curvilinear-Projection.html]]
+
+* WHICH IS THE BEST PROJECTION FOR THE WORLD MAP? Richard Capek. Department of Cartography and Geoinformatics. Charles University [[http://icaci.org/documents/ICC_proceedings/ICC2001/icc2001/file/f24014.doc]]
+
+* PROJ.4 Cartographic Projections Library (with source code for many projections) [[http://trac.osgeo.org/proj/]]
