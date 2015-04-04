@@ -1,6 +1,6 @@
 Blinky comes packaged with the Quake demo.  The demo files are in `id1/pak0.pak`.
 
-To use Blinky with the full version of Quake, drop the `id1/*.pak` files from the full installation into Blinky's `id1/` directory.
+To use Blinky with the full version of Quake, drop the `id1/*.pak` files from the full installation into Blinky's `id1/` directory.  This will replace the original demo file, `id1/pak0.pak`.
 
 ### Using with expansion packs
 
